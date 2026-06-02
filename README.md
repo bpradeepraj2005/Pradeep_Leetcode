@@ -462,4 +462,8 @@ I upload my solutions here, If there is any tip to ace my coding skill, pls shar
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PRADEEPGITtest/Pradeep_Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/PRADEEPGITtest/Pradeep_Leetcode/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
