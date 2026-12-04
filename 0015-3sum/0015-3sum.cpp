@@ -1,0 +1,35 @@
+class Solution {
+public:
+    vector<vector<int>> threeSum(vector<int>& nums) {
+        int n=nums.size();
+        sort(nums.begin(), nums.end());
+        vector<vector<int>>res;
+        for(int i=0; i<n; i++){
+
+            if(i>0 && nums[i]==nums[i-1]) continue;
+            
+            int j=i+1;
+            int k=n-1;
+
+            while(j<k){
+                int tot=nums[i]+nums[j]+nums[k];
+
+                if(tot<0){
+                    j++;
+                }
+
+                else if(tot>0) k--;
+
+                else {
+                    res.push_back({nums[i], nums[j], nums[k]});
+                    j++;
+
+                    while(nums[j]==nums[j-1] && j<k) j++;
+                }
+            }
+
+        }
+
+        return res;
+    }
+};
