@@ -127,6 +127,7 @@ I upload my solutions here, If there is any tip to ace my coding skill, pls shar
 | [2698-find-the-array-concatenation-value](https://github.com/PRADEEPGITtest/Pradeep_Leetcode/tree/master/2698-find-the-array-concatenation-value) |
 | [2707-merge-two-2d-arrays-by-summing-values](https://github.com/PRADEEPGITtest/Pradeep_Leetcode/tree/master/2707-merge-two-2d-arrays-by-summing-values) |
 | [2816-lexicographically-smallest-palindrome](https://github.com/PRADEEPGITtest/Pradeep_Leetcode/tree/master/2816-lexicographically-smallest-palindrome) |
+| [3884-first-matching-character-from-both-ends](https://github.com/PRADEEPGITtest/Pradeep_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -174,6 +175,7 @@ I upload my solutions here, If there is any tip to ace my coding skill, pls shar
 | [3396-valid-word](https://github.com/PRADEEPGITtest/Pradeep_Leetcode/tree/master/3396-valid-word) |
 | [3484-lexicographically-smallest-string-after-a-swap](https://github.com/PRADEEPGITtest/Pradeep_Leetcode/tree/master/3484-lexicographically-smallest-string-after-a-swap) |
 | [3753-maximum-difference-between-even-and-odd-frequency-i](https://github.com/PRADEEPGITtest/Pradeep_Leetcode/tree/master/3753-maximum-difference-between-even-and-odd-frequency-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/PRADEEPGITtest/Pradeep_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
